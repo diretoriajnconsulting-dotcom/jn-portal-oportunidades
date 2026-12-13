@@ -1,5 +1,5 @@
 {
- "executado_em": "2026-12-12T05:59:18.879557",
+ "executado_em": "2026-12-13T04:45:06.355648",
  "uf": "PB",
  "programas_abertos": [
   "2041120260005",
@@ -87,6 +87,7 @@
   "3600020260104",
   "3600020260105",
   "3600020260106",
+  "4000020260007",
   "4200020260003",
   "4200020260004",
   "4200020260009",
@@ -155,8 +156,8 @@
   "8400020260003"
  ],
  "origem_last_modified": {
-  "siconv_programa": "Fri, 11 Dec 2026 11:15:39 GMT",
-  "siconv_programa_proposta": "Fri, 11 Dec 2026 11:15:28 GMT",
-  "siconv_proposta": "Fri, 11 Dec 2026 11:15:52 GMT"
+  "siconv_programa": "Sat, 12 Dec 2026 11:13:45 GMT",
+  "siconv_programa_proposta": "Sat, 12 Dec 2026 11:13:54 GMT",
+  "siconv_proposta": "Sat, 12 Dec 2026 11:13:52 GMT"
  }
 }
